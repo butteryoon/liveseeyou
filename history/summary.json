@@ -23,15 +23,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/butteryoon.tistory.com.ico",
     "slug": "butteryoon-tistory",
     "status": "down",
-    "uptime": "99.60%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "81.79%",
-    "uptimeMonth": "94.24%",
-    "uptimeYear": "99.52%",
+    "uptime": "99.59%",
+    "uptimeDay": "88.81%",
+    "uptimeWeek": "80.19%",
+    "uptimeMonth": "93.88%",
+    "uptimeYear": "99.49%",
     "time": 1923,
     "timeDay": 0,
     "timeWeek": 1511,
-    "timeMonth": 1680,
+    "timeMonth": 1683,
     "timeYear": 1964,
     "dailyMinutesDown": {
       "2026-11-24": 93,
@@ -40,7 +40,7 @@
       "2026-12-12": 75,
       "2026-12-16": 725,
       "2026-12-15": 451,
-      "2026-12-19": 0
+      "2026-12-19": 161
     }
   },
   {
@@ -57,7 +57,7 @@
     "time": 7750,
     "timeDay": 6481,
     "timeWeek": 6138,
-    "timeMonth": 7644,
+    "timeMonth": 7537,
     "timeYear": 7750,
     "dailyMinutesDown": {}
   },
