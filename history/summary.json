@@ -14,7 +14,7 @@
     "timeDay": 274,
     "timeWeek": 136,
     "timeMonth": 139,
-    "timeYear": 125,
+    "timeYear": 126,
     "dailyMinutesDown": {}
   },
   {
@@ -22,17 +22,17 @@
     "url": "https://butteryoon.tistory.com",
     "icon": "https://icons.duckduckgo.com/ip3/butteryoon.tistory.com.ico",
     "slug": "butteryoon-tistory",
-    "status": "down",
-    "uptime": "99.57%",
-    "uptimeDay": "79.93%",
+    "status": "up",
+    "uptime": "99.56%",
+    "uptimeDay": "79.95%",
     "uptimeWeek": "82.59%",
-    "uptimeMonth": "92.29%",
-    "uptimeYear": "99.36%",
-    "time": 1923,
-    "timeDay": 1307,
-    "timeWeek": 1621,
-    "timeMonth": 1677,
-    "timeYear": 1960,
+    "uptimeMonth": "91.74%",
+    "uptimeYear": "99.31%",
+    "time": 1924,
+    "timeDay": 1612,
+    "timeWeek": 1676,
+    "timeMonth": 1692,
+    "timeYear": 1962,
     "dailyMinutesDown": {
       "2026-11-24": 93,
       "2026-11-23": 593,
@@ -42,8 +42,9 @@
       "2026-12-15": 451,
       "2026-12-19": 329,
       "2026-12-20": 170,
-      "2026-12-22": 114,
-      "2026-12-21": 242
+      "2026-12-22": 289,
+      "2026-12-21": 242,
+      "2026-12-23": 65
     }
   },
   {
