@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 124,
-    "timeDay": 156,
+    "timeDay": 172,
     "timeWeek": 162,
-    "timeMonth": 141,
+    "timeMonth": 144,
     "timeYear": 126,
     "dailyMinutesDown": {}
   },
@@ -24,14 +24,14 @@
     "slug": "butteryoon-tistory",
     "status": "down",
     "uptime": "99.53%",
-    "uptimeDay": "99.78%",
+    "uptimeDay": "89.39%",
     "uptimeWeek": "79.26%",
-    "uptimeMonth": "90.92%",
-    "uptimeYear": "99.11%",
+    "uptimeMonth": "90.57%",
+    "uptimeYear": "99.08%",
     "time": 1929,
-    "timeDay": 1987,
+    "timeDay": 0,
     "timeWeek": 1749,
-    "timeMonth": 1711,
+    "timeMonth": 1712,
     "timeYear": 1952,
     "dailyMinutesDown": {
       "2026-11-24": 93,
@@ -47,7 +47,7 @@
       "2026-12-23": 387,
       "2026-12-24": 550,
       "2026-12-25": 174,
-      "2026-12-26": 0
+      "2026-12-26": 153
     }
   },
   {
@@ -62,9 +62,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 7396,
-    "timeDay": 4418,
+    "timeDay": 3348,
     "timeWeek": 5423,
-    "timeMonth": 7150,
+    "timeMonth": 7057,
     "timeYear": 7396,
     "dailyMinutesDown": {}
   },
@@ -80,9 +80,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 161,
-    "timeDay": 160,
+    "timeDay": 181,
     "timeWeek": 150,
-    "timeMonth": 162,
+    "timeMonth": 161,
     "timeYear": 161,
     "dailyMinutesDown": {}
   }
